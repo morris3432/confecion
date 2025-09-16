@@ -1,0 +1,22 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+  background-image: url(https://usagif.com/wp-content/uploads/gif-heart-9.gif);
+  background-position: center;
+  background-size: cover;
+  background-repeat: no-repeat;
+  @apply h-screen w-full text-white !important;
+} /* fondo de corazones */
+
+@layer utilities {
+  .neon-pink {
+    text-shadow:
+      0 0 5px #ec4899,
+      0 0 10px #ec4899,
+      0 0 20px #ec4899,
+      0 0 40px #ec4899,
+      0 0 80px #ec4899;
+  }
+}
