@@ -48,8 +48,8 @@ const Home = () => {
         </div>
       </div>
       <div className="flex flex-col gap-4 mt-4">
-        <Butons label="Si" className="bg-pink-800" onDo={() => onDo("Si")} icon={<FaHeart size={20} className="text-red-800" />} />
-        <Butons label="No, gracias"  onDo={() => onDo("No")} desabled={desabled} />
+        <Butons label={`I love`} className="bg-pink-800" onDo={() => onDo("Si")} icon={<FaHeart size={20} className="text-red-800" />} />
+        {/* <Butons label="No, gracias"  onDo={() => onDo("No")} desabled={desabled} /> */}
       </div>
     </div >
   )

@@ -2,8 +2,12 @@
 @tailwind components;
 @tailwind utilities;
 
+:root{
+  --imgb: url("https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRyzMlVBD5T7a0KGAiYO9GmSJT9VHzHPBjOAg&s");
+}
+
 body {
-  background-image: url(https://usagif.com/wp-content/uploads/gif-heart-9.gif);
+  background-image: var(--imgb);
   background-position: center;
   background-size: cover;
   background-repeat: no-repeat;
